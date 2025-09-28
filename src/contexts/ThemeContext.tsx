@@ -27,7 +27,7 @@ const defaultTheme: ThemeConfig = {
   logoUrl: 'https://cgahzcwiqcblmkwblqaj.supabase.co/storage/v1/object/public/ahhijeet/siksha%20logo.png',
   brandName: 'Siksha store',
   welcomeMessage: 'Welcome to siksha.store. How can we assist you today?',
-  quickActions: ['New Courses', 'Track my order', 'Size guide', 'Contact support'],
+  quickActions: ['New Course', 'Track my order', 'Size guide', 'Contact support'],
   badgeImages: ['https://cgahzcwiqcblmkwblqaj.supabase.co/storage/v1/object/public/ahhijeet/abhijeet.jpg' , 'https://cgahzcwiqcblmkwblqaj.supabase.co/storage/v1/object/public/ahhijeet/ritik1.jpg']
 };
 

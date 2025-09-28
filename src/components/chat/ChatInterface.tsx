@@ -139,7 +139,7 @@ const ChatInterface = () => {
   const [isLoading, setIsLoading] = useState(false);
 
   const apiKey = 'c24b5ae5-acc4-446a-a601-f590170aba94';
-  const assistantId = '86f68230-4722-482c-abd5-17bddd490415';
+  const assistantId = 'ed7ec4db-4de9-48c5-96cd-b2e2de7a1c60';
   const { isConnected, startCall, stopCall, transcript, clearTranscript } = useVapi(apiKey, assistantId);
 
   const startChat = (initialMessage?: string) => {
