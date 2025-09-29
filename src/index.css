@@ -381,6 +381,10 @@ textarea::placeholder {
 }
 
 
+.-top-2 {
+    top: -2.5rem;
+}
+
 /* for the frontend color in welcomeScreen Widget*/
 /* change blue to any color */
   /* return (
